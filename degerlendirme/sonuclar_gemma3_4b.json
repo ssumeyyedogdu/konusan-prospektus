@@ -1,0 +1,887 @@
+[
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "*   Mide bulantısı, kusma, şişkinlik. *   Yüksek tansiyon. *   Ciltte kızarıklık, kaşıntı, döküntü. *   Yorgunluk, halsizlik.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Hazımsızlık (dispepsi) • Mide ve barsak kanaması (Gastrointestinal kanama) • Bulantı • Kusma • Vücutta sıvı birikimi, örneğin ayak bileklerinde şişlik (ödem) • Halsizlik, hasta hissetme • Yükselmiş karaciğer enzimleri • Şişkinlik, • Melena • Kan kusma (hematemez), • Yorgunluk • Kanama süresinde artış Yaygın olmayan: • Kansızlık (demir eksikiği anemisi) • Sıvı tutulumu (sıvı retansiyonu) • Uyuşma (parestezi) • Yüksek tansiyon (hipertansiyon) • Astım • Mide iltihabı (gastrit) • Mide ya da oniki parmak barsağında yara (peptik ülser) • Mide-barsak kanalında yara (gastrointestinal ülser) • Bir çeşit alerjik rahatsızlık (anjiyoödem) • Kaşıntı (pruritus) • Kurdeşen (ürtiker) • Aşırı duyarlılık",
+   "• Anormal karaciğer fonksiyonu • Genelde kendiliğinden geçen, el, yüz ve ayakta dantele benzer kızarıklık oluşturan, aşırı duyarlılık durumu (eritema multiforme) • Ciltte ve göz çevresinde kan oturması, şişlik ve kızarıklıkla seyreden iltihap (StevensJohnson sendromu) • Deride içi sıvı dolu kabarcıklarla seyreden ciddi bir hastalık (toksik epidermal nekroliz) Bilinmiyor: • Göz sinirinin iltihabı (optik nevrit) • Beyni besleyen damarların tıkanması veya kanaması ile ortaya çıkan, hasar gören beyin bölgesi ile ilgili belirtiler (serebrovasküler olay) • Beyin zarı iltihabı (aseptik menenjit) • Kalın bağırsak iltihabı (kolit) • İltihaplı bağırsak hastalığı (crohn hastalığı)",
+   "• Aşırı duyarlılık • Görme hasarı • Kulak çınlaması (tinnutus) • Baş dönmesi hissi (vertigo) • Kalp yetmezliği • Nefes Darlığı (dispne) • Ağız ülseri • Mide-barsak kanalında delinme (gastrointestinal perforasyon) • Ciltte döküntü • Purpura (deride yer alan morumsu leke) • Işığa duyarlılık (fotosensitivite) Seyrek: • Ciddi alerjik reaksiyonlar (anafilaktik reaksiyonlar) • Böbreğin en küçük yapı birimi nefronlarda yapı bozukluğu (nefrotik sendrom) • Böbreklerdeki tübülleri ve bunları çevreleyen dokuları (interstisyel doku) etkileyen bir iltihaplanma (tübülointerstisyel nefrit) • Depresyon • Bilinç karışıklığı (konfüzyon) • Uyuklama (somnolans) • Uykusuzluk • Bronşların daralması (bronkospazm)",
+   "• Bronşların daralması (bronkospazm) • Böbrek yetmezliği ve akut böbrek yetmezliği Çok seyrek: • Kanda beyaz kan hücresinin eksik olması (lökopeni) • Granülosit denilen kan hücrelerinizin sayısında artma (agranülositoz) • Kan hücreleri sayısında ciddi azalma (aplastik anemi) • Kanda nötrofil denilen kan hücrelerinin eksik olması (nötropeni) • Kanın pıhtılaşmasını sağlayan hücrelerin kanda düşük olması (trombositopeni) • Bir tür kansızlık (hemolitik anemi) • Sanrı (halüsinasyon) • Pankreas iltihabı (pankreatit) • Sarılık, • Safra akışının yavaşlaması veya durması (kolestatik sarılık) • Anormal karaciğer fonksiyonu"
+  ],
+  "sure_sn": 30.3
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Bu, günde bir buçuk veya 2 tablet almanız demektir.",
+  "sistem_cevabi": "Tavsiye edilen günlük doz 150 mg ile 200 mg arasındadır. Belirtileriniz şiddetliyse, günde 300 mg'a kadar artırabilirsiniz.\n\n⚠️ *Doz değiştirmek, ilacı bırakmak ya da ilacı başkasına vermek için önce doktorunuza veya eczacınıza danışın.*",
+  "durum": "cevap",
+  "kanitlar": [
+   "Uygun kullanım ve doz/uygulama sıklığı için talimatlar: Tavsiye edilen günlük toplam doz bölünmüş dozlar halinde 150 mg-200 mg’dır.",
+   "Bu, günde bir buçuk veya 2 tablet almanız demektir.",
+   "Hastalığınızın belirtilerinin şiddetine göre doz günde 300 mg’a kadar arttırılabilir."
+  ],
+  "sure_sn": 15.9
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, eklem ağrısı ve şişliği için kullanılır. Eklemlerdeki kronik hastalıkları tedavi eder. Adet ağrısı tedavisinde de kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık (Ankilozan spondilit) • Akut kas iskelet sistemi ağrıları • Akut gut artriti • Adet ağrısı (dismenore) tedavisinde kullanılır.",
+   "MAJEZİK, • Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık (romatoid artrit) • Eklemlerin aşınması sonucu ortaya çıkan ve halk arasında kireçlenme olarak da bilinen bir hastalık (osteoartrit) • Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık"
+  ],
+  "sure_sn": 13.9
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "MAJEZİK’i çocukların göremeyeceği yerlerde saklayın. 25 C’nin altındaki sıcaklıklarda saklayın. Son kullanma tarihiyle birlikte kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "MAJEZİK’in saklanması MAJEZİK’i çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "25 C’nin altındaki oda sıcaklığında saklayınız.",
+   "Son kullanma tarihiyle uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 8.8
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, eklem ağrısı, şişlik ve şekil bozukluğuna neden olan hastalıklar için kullanılır. Ayrıca gut artriti ve adet ağrısı tedavisinde de kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık (Ankilozan spondilit) • Akut kas iskelet sistemi ağrıları • Akut gut artriti • Adet ağrısı (dismenore) tedavisinde kullanılır.",
+   "MAJEZİK, • Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık (romatoid artrit) • Eklemlerin aşınması sonucu ortaya çıkan ve halk arasında kireçlenme olarak da bilinen bir hastalık (osteoartrit) • Eklemlerde ağrı, şişlik ve şekil bozukluğuna neden olan devamlı (kronik) bir hastalık"
+  ],
+  "sure_sn": 11.9
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme",
+  "sistem_cevabi": "Emzirme sırasında CİPRO kullanmayınız. Çünkü ilaç bebeğe zarar verebilir. Doktorunuza danışınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "İlacı kullanmadan önce doktorunuza veya eczacınıza danışınız.",
+   "Emzirme sırasında CİPRO kullanmayınız, çünkü siprofloksasin anne sütüne geçer ve bebeğinize zararlı olabilir."
+  ],
+  "sure_sn": 12.3
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "CİPRO’yu çocukların göremeyeceği yerlerde saklayın. İlacı 25°C'nin altındaki sıcaklıklarda saklayın. Son kullanma tarihiyle uyumlu kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "CİPRO’nun saklanması CİPRO’yu çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "CİPRO’yu 25°C'nin altındaki oda sıcaklığında saklayınız.",
+   "Son kullanma tarihiyle uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 10.7
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tabletleri aç karnına ya da tok karnına alabilirsiniz.",
+  "sistem_cevabi": "Tabletleri aç karniya ya da tok karniya alabilirsiniz. Tabletleri yeterli miktarda sıvı ile birlikte alınız. Unutulan dozları dengelemek için çift doz almayın.\n\n⚠️ *Doz değiştirmek, ilacı bırakmak ya da ilacı başkasına vermek için önce doktorunuza veya eczacınıza danışın.*",
+  "durum": "cevap",
+  "kanitlar": [
+   " Tabletleri aç karnına ya da tok karnına alabilirsiniz.",
+   " Tabletleri yeteri miktarda sıvı ile birlikte alınız.",
+   "Unutulan dozları dengelemek için çift doz almayınız."
+  ],
+  "sure_sn": 12.0
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Özellikle genital enfeksiyonlar, karın enfeksiyonları ve cilt enfeksiyonları için uygundur. Ayrıca, bazı bakteriyel enfeksiyonları önlemek için de kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "(dölyatağı ekleri (adneks) olan yumurtalıklar ve tüplerin akut ya da kronik iltihabı), bel soğukluğu (gonore), prostatit dahil genital organların enfeksiyonlarında, sindirim sistemi enfeksiyonlarında, karın zarı iltihabı (peritonit) gibi karın boşluğu enfeksiyonlarında, cilt ve yumuşak doku enfeksiyonlarında, kemik ve eklem enfeksiyonlarında, Neisseria meningitidis adlı bakterinin neden olduğu enfeksiyonların 18 yaş üzeri önlenmesinde ve şarbon solunması yoluyla maruziyet durumunda ve kötü huylu dış kulak iltihabında kullanılır."
+  ],
+  "sure_sn": 19.4
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, CİPRO’yu kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz:",
+  "sistem_cevabi": "Seyrek nöbetler, göğüste sıkışma veya baş dönmesi gibi belirtilerle birlikte şiddetli alerjik reaksiyon meydana gelirse ilacı bırakın.",
+  "durum": "cevap",
+  "kanitlar": [
+   ": Eldeki verilerden hareketle tahmin edilemiyor.",
+   "Aşağıdakilerden biri olursa, CİPRO’yu kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz: Seyrek  Nöbetler Çok seyrek  Göğüste sıkışma, baş dönmesi, hasta veya baygınlık hissi veya ayağa kalkınca baş dönmesi meydana gelmesi gibi belirtilerle birlikte şiddetli, ani alerjik reaksiyon (anaflaktik reaksiyon/şok) (2."
+  ],
+  "sure_sn": 14.8
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Augmentin’i çocukların göremeyeceği yerde saklayın. 25°C’nin altındaki kuru bir yerde muhafaza edin. Son kullanma tarihiyle uyumlu kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "AUGMENTİN’in saklanması AUGMENTİN’i çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "25°C’nin altındaki oda sıcaklığında ve kuru bir yerde muhafaza ediniz.",
+   "Son kullanma tarihiyle uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 9.4
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, AUGMENTİN’i kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz:",
+  "sistem_cevabi": "Deri döküntüsü, kan damarlarının iltihaplanması veya ateş gibi belirtiler varsa ilacı kullanmayı durdurun. Bu durumlar alerjik reaksiyonu gösterebilir. Hemen doktorunuza başvurun veya hastanenin acil bölümüne gidin.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Aşağıdakilerden biri olursa, AUGMENTİN’i kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz: Dikkat etmeniz gereken durumlar Alerjik reaksiyonlar: • Deri döküntüsü • Kan damarlarının iltihaplanması (vaskülit); deri üzerinde kırmızı veya mor kabarık noktalar şeklinde gözle görülebilir fakat vücudun başka kısımlarını da etkileyebilir • Ateş, eklem ağrısı, boyun, koltukaltı veya kasık bezlerinde şişme, •"
+  ],
+  "sure_sn": 15.7
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Yemeklerle birlikte alınız.",
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 10.7
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Standart doz: Günde üç kez 1 tablet",
+  "sistem_cevabi": "Günde üç kez kullanmalısınız. Yetişkinler ve 40 kg’dan büyük çocuklar için bu şekilde.",
+  "durum": "cevap",
+  "kanitlar": [
+   "AUGMENTİN’i 2 haftadan daha uzun süre kullanmayınız.",
+   "Yetişkinler ve ≥ 40 kg çocuklar için: Standart doz: Günde üç kez 1 tablet 40 kg’dan az çocuklar için: 6 yaşından küçük çocuklar tercihen AUGMENTİN’in oral süspansiyon formları ile tedavi edilmelidir.",
+   "40 kg’dan az çocuklar için AUGMENTİN tablet kullanılmadan önce doktorunuza veya eczacınıza danışılmalıdır."
+  ],
+  "sure_sn": 15.2
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme",
+  "sistem_cevabi": "Emzirmeyi kesmeniz gerekebilir. İlacın bebekte ishal ve mantar enfeksiyonu yapma olasılığı var. Doktorunuza danışınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "İlacı kullanmadan önce doktorunuza danışınız.",
+   "Dolayısıyla emzirilen bebeklerde ishal ve mukoz membranlarda mantar enfeksiyonu görülme olasılığı vardır, bu nedenle emzirmeyi kesmeniz gerekebilir.",
+   "AUGMENTİN’i aşağıdaki durumlarda DİKKATLİ KULLANINIZ Eğer: • Karaciğer ve böbrek problemleri nedeniyle tedavi görüyorsanız • İdrar çıkışınız düzenli değilse • Glandüler ateşiniz varsa (bir çeşit viral enfeksiyon) • Enfeksiyöz mononükleoza (bir enfeksiyon hastalığı) ilişkin bir şüpheniz varsa, (AUGMENTİN kullanımını takiben görülen kızamık benzeri döküntü enfeksiyöz mononükleoz ile ilişkili olabilir.) • AUGMENTİN’i doktorunuzun tavsiye ettiği süre boyunca kullanınız."
+  ],
+  "sure_sn": 16.0
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bir dozu unutursam ne yapmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "NORVASC’ı kullanmayı unutursanız",
+  "sistem_cevabi": "Bir tablet almayı unutursanız, o gün o dozu almayınız. Sonraki gün ilacınızı doğru zamanında alınız. Unutulan dozları dengelemek için çift doz almayınız.\n\n⚠️ *Doz değiştirmek, ilacı bırakmak ya da ilacı başkasına vermek için önce doktorunuza veya eczacınıza danışın.*",
+  "durum": "cevap",
+  "kanitlar": [
+   "Bir tablet almayı unutursanız, o gün o dozu almayınız.",
+   "Sonraki gün ilacınızı doğru zamanında alınız.",
+   "Unutulan dozları dengelemek için çift doz almayınız."
+  ],
+  "sure_sn": 14.1
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "İlacın yan etkileri şunlardır: Kan şekerinde artış. Kas güçsüzlüğüne yol açabilir. Diş eti şişmesi ve karın şişkinliği görülebilir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Kan şekerinde artış (hiperglisemi) • Kas güçsüzlüğüne, uyuşmaya veya karıncalanmaya yol açabilecek bir sinir bozukluğu • Diş eti şişmesi, diş eti kanaması • Karın şişkinliği (gastrit) • Anormal karaciğer fonksiyonları, karaciğer iltihabı (hepatit), cildin sarılaşması (sarılık), bazı medikal testlere etkisi olabilecek karaciğer enzim yükselmesi • Kas gerginliğinde artış • Genelde cilt kızarıklığı ile birlikte kan damarlarının iltihabı • Işığa karşı duyarlılık • Katılık, titreme ve/veya hareket bozukluğu ile beraber gözlenen bozukluklar Bilinmiyor • Titreme, sabit duruş, ifadesiz yüz, karmaşık ve yavaş hareketler, dengesiz yürümek",
+   "• Titreme, sabit duruş, ifadesiz yüz, karmaşık ve yavaş hareketler, dengesiz yürümek • Toksik epidermal nekroliz (TEN), derinin tüm tabakalarını içine alan yaygın epidermal eksfoliasyon (ölü hücrelerin uzaklaştırılması), ateş, konjonktivit (göz akını ve göz kapaklarının içini örten şeffaf dokunun iltihaplanması), rinit, öksürük, boğaz ağrısı, kas ağrısı ve mukoza zarı (örn.; burun, ağız, mide gibi organların yüzeyini kaplayan nemli doku) tutulumu ile karakterize ilaçlarla tetiklenen sistemik bir hastalık Bu yan etkilerden biri ciddileşirse doktora başvurunuz."
+  ],
+  "sure_sn": 30.1
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı",
+  "sistem_cevabi": "NORVASC, araç veya makine kullanma yeteneğinizi etkileyebilir. Eğer hasta, sersem veya yorgun hissederseniz, araç kullanmayın. Baş ağrısı da araç kullanmanızı engeller.",
+  "durum": "cevap",
+  "kanitlar": [
+   "NORVASC, araç veya makine kullanma yeteneğinizi etkileyebilir.",
+   "Eğer tabletleriniz hasta, sersem veya yorgun hissetmenize neden oluyorsa veya baş ağrısı yapıyorsa, araç veya makine kullanmayınız ve hemen doktorunuza bildiriniz."
+  ],
+  "sure_sn": 18.4
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "NORVASC, yüksek tansiyon veya göğüs ağrısı için kullanılır. Göğüs ağrısı, kalp kasına yeterli kan gitmemesiyle oluşur. Bu ilaç ağrıyı geçirebilir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• NORVASC yüksek kan basıncının (hipertansiyon) veya anjina adı verilen belirli tip göğüs ağrısının tedavisinde kullanılan bir ilaçtır.",
+   "• Anjina, kalp kasının bir kısmına yeterli kan gitmediğinde oluşan ağrı veya rahatsızlık hissidir.",
+   "NORVASC bu ağrıyı geçirebilir."
+  ],
+  "sure_sn": 13.3
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Hamileyken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Hamileyseniz veya emziriyorsanız",
+  "sistem_cevabi": "Hamile olduğunuzu fark ederseniz hemen doktorunuza danışın. Emzirme İlacı kullanmadan önce doktorunuza danışın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Bu sebeple, hamile olabileceğinizi düşünüyorsanız veya hamile kalmayı planlıyorsanız, amlodipin almadan önce doktorunuza söylemelisiniz.",
+   "Tedaviniz sırasında hamile olduğunuzu fark ederseniz hemen doktorunuza veya eczacınıza danışınız.",
+   "Emzirme İlacı kullanmadan önce doktorunuza veya eczacınıza danışınız."
+  ],
+  "sure_sn": 16.9
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "GLİFOR’u çocukların ulaşamayacağı yerde saklayın. 25°C’nin altında ve ışıktan saklayın. Son kullanma tarihiyle birlikte kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "GLİFOR’un saklanması GLİFOR’u çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "25°C’nin altındaki oda sıcaklığında ve ışıktan koruyarak saklayınız.",
+   "Son kullanma tarihi ile uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 11.8
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": " Doktorunuz farklı bir tavsiyede bulunmadıkça erişkinlerde standart başlangıç dozu günde iki veya üç kez 500 mg veya 850 mg GLİFOR’dur.",
+  "sistem_cevabi": "Günde iki veya üç kez kullanabilirsiniz. Dozunuz 500 mg veya 850 mg olabilir. Sabah kahvaltınızda almalısınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Uygun kullanım ve doz/uygulama sıklığı için talimatlar:  Doktorunuz farklı bir tavsiyede bulunmadıkça erişkinlerde standart başlangıç dozu günde iki veya üç kez 500 mg veya 850 mg GLİFOR’dur.",
+   "Alınabilecek en fazla günlük dozu üçe bölünmüş şekilde 3000 mg’dır.",
+   " Günde bir doz GLİFOR alıyorsanız, sabah alınız (kahvaltıda)."
+  ],
+  "sure_sn": 18.0
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "GLİFOR’u aşağıdaki durumlarda KULLANMAYINIZ",
+  "sistem_cevabi": "GLİFOR’u kullanmadan önce dikkat edilmesi gerekenler: * Eğer metformin veya GLİFOR’un bileşiminde bulunan yardımcı maddelerden herhangi birine karşı alerjiniz varsa. * Karaciğer problemleriniz varsa. * Böbrek fonksiyonlarınızın ciddi olarak azalması durumunda. * Ağır hiperglisemi (yüksek kan şekeri) durumunuz varsa.",
+  "durum": "cevap",
+  "kanitlar": [
+   "GLİFOR’u kullanmadan önce dikkat edilmesi gerekenler GLİFOR’u aşağıdaki durumlarda KULLANMAYINIZ Eğer:  Metformin veya GLİFOR’un bileşiminde bulunan yardımcı maddelerden herhangi birine karşı (yardımcı maddeler listesine bakınız) alerjiniz varsa,  Karaciğer problemleriniz varsa  Böbrek fonksiyonlarınızın ciddi olarak azalması durumunda  Ağır hiperglisemi (yüksek kan şekeri), bulantı, kusma, ishal, hızlı kilo kaybı, laktik asidoz (laktik asidoz riski aşağıda açıklanmıştır) ya da ketoasidoz gibi durumların eşlik ettiği kontrol altına alınamayan bir şeker hastalığınız varsa, Ketoasidoz ‘‘keton cisimcikleri’’ denilen maddelerin kanda birikip diyabetik komaya yol açabileceği bir tablodur."
+  ],
+  "sure_sn": 20.3
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı",
+  "sistem_cevabi": "Bu belirtileri hissetmeye başlarsanız araç ve makine kullanmayınız. Bu nedenle GLİFOR araç ve makine kullanma yeteneğinizi etkilemez. GLİFOR tek başına hipoglisemiye neden olmaz.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Bu nedenle GLİFOR araç ve makine kullanma yeteneğinizi etkilemez.",
+   "Bu belirtileri hissetmeye başlarsanız araç ve makine kullanmayınız.",
+   "GLİFOR tek başına hipoglisemiye (kan şekeri düzeyinin çok düşük olması) neden olmaz."
+  ],
+  "sure_sn": 16.4
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Hamileyken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Hamilelik",
+  "sistem_cevabi": "Hamileyseniz, hamile olma ihtimaliniz varsa, GLİFOR kullanmayın. Doktorunuzu bilgilendirmeniz gerekir. Tedaviniz değiştirilebilir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Hamileyseniz, hamile olma ihtimalinizin olduğunu düşünüyorsanız veya hamile kalmayı planlıyorsanız, GLİFOR kullanmadan önce doktorunuzu bilgilendiriniz; bu durumda doktorunuz tedavinizi değiştirebilir.",
+   "Emzirme İlacı kullanmadan önce doktorunuza veya eczacınıza danışınız.",
+   "Emziriyorsanız veya bebeğinizi emzirmeyi planlıyorsanız GLİFOR kullanmayınız."
+  ],
+  "sure_sn": 36.1
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Emziriyorsanız veya emzirmeyi planlıyorsanız,",
+  "sistem_cevabi": "Emzirme döneminde LANSOR kullanmanız önerilmemektedir. Emzirme İlacı kullanmadan önce doktorunuza danışınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Emzirme İlacı kullanmadan önce doktorunuza veya eczacınıza danışınız.",
+   "Emzirme döneminde LANSOR’u kullanmanız önerilmemektedir."
+  ],
+  "sure_sn": 19.9
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "LANSOR’u aşağıdaki durumlarda KULLANMAYINIZ:",
+  "sistem_cevabi": "Lansoprazol, yaşından küçük çocuklarda kullanılamaz. Eğer lansoprazol veya kapsülün içindekilerle alerjin varsa kullanmayın. Atazanavir kullananlar da bu ilacı kullanmamalıdır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Lansoprazol, bir yaşından küçük pediyatrik hastalarda onaylanmamıştır.",
+   "LANSOR’u kullanmadan önce dikkat edilmesi gerekenler LANSOR’u aşağıdaki durumlarda KULLANMAYINIZ: Eğer; • Lansoprazol veya kapsülün içeriğinde bulunan herhangi bir maddeye karşı önceden herhangi bir alerjik reaksiyon gösterdiyseniz, • Atazanavir içeren ilaçlar (HIV tedavisi için) kullanıyorsanız LANSOR’u kullanmayınız."
+  ],
+  "sure_sn": 26.1
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, mide ve on iki parmak bağırsağındaki ülserleri tedavi eder. Ayrıca yemek borusu iltihabını ve Helicobacter pylori enfeksiyonundan kaynaklanan ülserleri de tedavi eder.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Duodenal (oniki parmak barsağı) ve mide ülserlerinin engellenmesi ve tedavisinde, • Yemek borusu iltihabının (reflü özofajit) tedavisinde, • Midede ve on iki parmak bağırsağında ülser oluşumundan sorumlu tutulan Helicobacter pylori enfeksiyonundan kaynaklanan ülser tedavisinde, • Steroid olmayan yangı giderici ilaçların (aspirin, ibuprofen, ketoprofen ve piroksikam gibi) neden olduğu ülserlerin engellenmesi ve tedavisinde, • Gastroözofageal reflü hastalığında (bu hastalıkta mide asidi yemek borusuna kaçarak hasara ve iltihaplanmaya sebep olur), • Yemek borusundaki aside bağlı hasarın (eroziv özofajit) tedavisinde,"
+  ],
+  "sure_sn": 23.1
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Zihin karışıklığı, huzursuzluk, baş dönmesi, bulantı, ishal, karın ağrısı, kusma olabilir. Ek olarak, ciltte kızarıklık, kaşıntı, yorgunluk görülebilir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Seyrek (Tedavi edilen 1000 hastanın birinden az, fakat 10000 hastanın birinden fazla görülebilir): • Kansızlık • Uykusuzluk • Hayal görme • Zihin karışıklığı • Huzursuzluk • Vertigo (denge bozukluğundan kaynaklanan baş dönmesi) • Uyuşma • Uykululuk hali • Titreme • Görme bozuklukları • Dil iltihabı • Yemek borusu kandidiyazı (Bir tür mantar hastalığı) • Pankreas iltihabı • Tat alma bozuklukları • Karaciğer iltihabı • Sarılık • Nokta şeklindeki deri altı kanamaları • Cilt içinde kanamayla karakterize bir durum • Saç kaybı • Eritema multiforma (genelde kendiliğinden geçen, el, yüz ve ayakta dantele benzer kızarıklık oluşturan, aşırı duyarlılık durumu)",
+   "• Baş ağrısı • Baş dönmesi • Bulantı • İshal • Karın ağrısı • Kabızlık • Kusma • Gaz • Ağız veya boğazın kuruması • Karaciğer enzim seviyelerinde artış • Kurdeşen • Kaşıntı • Kızarıklık • Yorgunluk • Midede iyi huylu polipler Yaygın olmayan (Tedavi edilen 100 hastanın birinden az, fakat 1000 hastanın birinden fazla görülebilir): • Trombositopeni ( trombosit-kan pulcuğu- sayısında azalma) • Eozinofil adı verilen kan hücreleri sayısında artış (eozinofili) • Beyaz kan hücrelerinde (lökopeni) hafif azalma; • Depresyon • Eklem ağrısı • Kas ağrısı • Kalça, el bileği ya da omurgada kırık • Ödem Seyrek (Tedavi edilen 1000 hastanın birinden az, fakat 10000 hastanın birinden fazla görülebilir):"
+  ],
+  "sure_sn": 47.5
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Eğer LANSOR’u günde bir defa kullanıyorsanız, her sabah aynı saatte kahvaltıdan",
+  "sistem_cevabi": "Günde bir veya iki defa kullanabilirsiniz. Bir defa sabah kahvaltıdan önce, iki defa ise sabah ve akşam. Kapsülleri su ile yutunuz.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Uygun kullanım ve doz/uygulama sıklığı için talimatlar: • Eğer LANSOR’u günde bir defa kullanıyorsanız, her sabah aynı saatte kahvaltıdan önce alınız.",
+   "• Eğer LANSOR’u günde iki defa kullanıyorsanız, ilk dozu sabah kahvaltıdan önce, ikinci dozu akşam alınız.",
+   "Aşağıdaki antibiyotiklerle birlikte kombine olarak tavsiye edilen lansoprazol dozu 7 gün boyunca günde 2 kez 30 mg: klaritromisin 250-500 mg günde iki kez + amoksisilin 1 g günde 2 kez, klaritromisin 250 mg günde iki kez + metronidazol 400-500 mg günde 2 kez Uygulama yolu ve metodu : Kapsülleri bir bardak su ile yutunuz, ezmeyiniz ya da çiğnemeyiniz."
+  ],
+  "sure_sn": 18.5
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "PAROL, hafif ve orta şiddetli ağrıların tedavisinde kullanılır. Ayrıca ateşin semptomlarını gidermek için de kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• PAROL, her tabletinde 500 mg parasetamol içeren, ağrı kesici ve ateş düşürücü olarak etki eden bir ilaçtır.",
+   "• PAROL 20 ve 30 tablet içeren blister ambalajlardadır.",
+   "• PAROL hafif ve orta şiddetli ağrılar ve ateşin semptomatik (hastalığı tedavi edici değil, belirtileri giderici) tedavisinde kullanılır."
+  ],
+  "sure_sn": 9.6
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "PAROL’u aşağıdaki durumlarda KULLANMAYINIZ:",
+  "sistem_cevabi": "Parol’u kullanmadan önce dikkat edilmesi gerekenler: * Parasetamole karşı duyarlıysanız kullanmayın. * Şiddetli karaciğer veya böbrek sorunlarınız varsa dikkatli kullanın. * Kansızlığınız veya akciğer hastalığınız varsa doktorunuza danışın. * Parasetamol içeren başka ilaçlar alıyorsanız kullanmayın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "PAROL’u kullanmadan önce dikkat edilmesi gerekenler PAROL’u aşağıdaki durumlarda KULLANMAYINIZ: Eğer; • Parasetamole veya ilacın içeriğindeki diğer maddelere karşı duyarlı (alerjik) iseniz, • Şiddetli karaciğer ya da böbrek yetmezliğiniz varsa PAROL’u aşağıdaki durumlarda DİKKATLİ KULLANINIZ: Eğer; • Kansızlığı (anemisi) olanlarda, akciğer hastalarında, karaciğer ve böbrek fonksiyon bozukluğu olan hastalarda doktor kontrolü altında dikkatli kullanılmalıdır.",
+   "• Parasetamol içeren başka ilaç alıyorsanız kullanmayınız."
+  ],
+  "sure_sn": 16.3
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, PAROL’u kullanmayı durdurun ve DERHAL doktorunuza bildirin veya size en yakın hastanenin acil bölümüne başvurunuz:",
+  "sistem_cevabi": "El, ayak, yüz ve dudakların şişmesi olur. Astım ve nefes darlığı baş gösterir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Aşağıdakilerden biri olursa, PAROL’u kullanmayı durdurun ve DERHAL doktorunuza bildirin veya size en yakın hastanenin acil bölümüne başvurunuz: • El, ayak, yüz ve dudakların şişmesi ya da özellikle boğazda nefes darlığına yol açacak şekilde şişmesi (anafilaktik şok) • Alerjik belirtiler • Astım ve akciğerde nefes darlığına yol açacak astım benzeri belirtiler (bronkospazm)"
+  ],
+  "sure_sn": 635.9
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı",
+  "sistem_cevabi": "Araç ve makine kullanma üzerine etki beklenmez. PAROL kullanırken dikkatli olmalısınız. Uyanık kalan işler yaparken dikkatli olun.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Araç ve makine kullanma üzerine herhangi bir etki göstermesi beklenmez.",
+   "PAROL kullanırken, uyanık kalmanızı gerektiren işler yaparken dikkatli olmalısınız."
+  ],
+  "sure_sn": 19.3
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "PAROL, hafif ve orta şiddetli ağrıların tedavisinde kullanılır. Ayrıca ateşin semptomlarını gidermede de etkilidir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• PAROL, her tabletinde 500 mg parasetamol içeren, ağrı kesici ve ateş düşürücü olarak etki eden bir ilaçtır.",
+   "• PAROL 20 ve 30 tablet içeren blister ambalajlardadır.",
+   "• PAROL hafif ve orta şiddetli ağrılar ve ateşin semptomatik (hastalığı tedavi edici değil, belirtileri giderici) tedavisinde kullanılır."
+  ],
+  "sure_sn": 909.7
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "CORASPIN’i çocukların ulaşamayacağı yerde saklayın. 25 derece altındaki serin ve kuru bir yerde saklayın. Son kullanma tarihiyle birlikte kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "CORASPIN’in saklanması CORASPIN’i çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "25oC altındaki oda sıcaklığında, kuru ve serin bir yerde saklayınız.",
+   "Son kullanma tarihiyle uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 20.4
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bir dozu unutursam ne yapmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "CORASPIN’i kullanmayı unutursanız",
+  "sistem_cevabi": "Bir dozu unutursanız bir doktora danışın. CORASPIN’i kullanmayı unutursanız çift doz almayın. Unutulan dozları dengelemek için bir doktorla konuşun.\n\n⚠️ *Doz değiştirmek, ilacı bırakmak ya da ilacı başkasına vermek için önce doktorunuza veya eczacınıza danışın.*",
+  "durum": "cevap",
+  "kanitlar": [
+   "CORASPIN’den kullanmanız gerekenden fazlasını kullanmışsanız bir doktor veya eczacı ile konuşunuz CORASPIN’i kullanmayı unutursanız Unutulan dozları dengelemek için çift doz almayınız."
+  ],
+  "sure_sn": 318.6
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tabletleri tercihen yemeklerden en az 30 dakika önce ağızdan alarak kullanınız.",
+  "sistem_cevabi": "İlacı yemeklerden en az 30 dakika önce alın. Tabletleri bol suyla alınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Uygulama yolu ve metodu: Tabletleri tercihen yemeklerden en az 30 dakika önce ağızdan alarak kullanınız.",
+   "Tabletler bol suyla alınmalıdır.",
+   "Tabletler ezilmemeli, kırılmamalı ve çiğnenmemelidir."
+  ],
+  "sure_sn": 16.2
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, ani kalp krizinde kullanılır. Ayrıca, kalp krizinin tekrar etmesini önler. Damar ameliyatlarından sonra da kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "• Dinlenirken ortaya çıkan/hareketle ilişkili olmayan göğüs ağrısı (Anstabil anjina pektoris)nda standart tedavinin bir parçası olarak, • Ani kalp krizinde (Akut miyokard infarktüsünde) standart tedavinin bir parçası olarak, • Kalp krizinin tekrar etmesinden (reinfarktüs) korunmada, • Kalp ve damar ameliyatları sonrası damar tıkanmaları ve pıhtıların önlenmesinde, • Riskli hasta gruplarında geçici felçlerin ve inmelerin önlenmesinde kullanılır."
+  ],
+  "sure_sn": 18.5
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Dinlenirken ortaya çıkan/hareketle ilişkisi olmayan göğüs ağrısında (anstabil anjina pektoris) standart tedavinin bir parçası olarak günde 1 kez 75-300 mg,",
+  "sistem_cevabi": "Günde 1 kez kullanmalısınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Uygun kullanım ve doz/uygulama sıklığı için talimatlar: Doktorunuz ayrı bir tavsiyede bulunmadıkça; • Dinlenirken ortaya çıkan/hareketle ilişkisi olmayan göğüs ağrısında (anstabil anjina pektoris) standart tedavinin bir parçası olarak günde 1 kez 75-300 mg, • Ani kalp krizinde (akut miyokard infarktüsü) standart tedavinin bir parçası olarak günde 1 kez 75-300 mg, • Kalp krizinin tekrar etmesinde (reinfarktüs) günde 1 kez 75-300 mg, • Kalp ve damar ameliyatları (Perkütan translüminal koroner anjiyoplasti (PTKA), koroner arter by-pass grefti (KABG)) sonrası damar tıkanmaları ve pıhtıların önlenmesinde günde 1 kez 75-300 mg,"
+  ],
+  "sure_sn": 18.7
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "AERIUS, alerjik nezle ile ilişkili belirtileri giderir. Ayrıca ürtikerde kaşıntı ve kızarıklık gibi belirtileri ortadan kaldırır. AERIUS, alerjiye karşı kullanılan bir ilaçtır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "AERIUS alerjik nezle ile ilişkili hapşırık, burunda akıntı ve kaşıntı, damakta kaşınma ve gözlerde kaşınma, kızarıklık veya yaşarma gibi belirtileri (örneğin saman nezlesi, ev tozu akarına karşı alerji) giderir.",
+   "AERIUS ayrıca ürtiker (alerjiden kaynaklanan bir deri hastalığı) ile birlikte görülen kaşıntı ve derideki kabartı ve kızarıklık gibi belirtilerin ortadan kaldırılmasında kullanılır.",
+   "AERIUS, alerjiye karşı kullanılan bir ilaçtır."
+  ],
+  "sure_sn": 18.8
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tableti bütün olarak aç ya da tok karnına bir bardak su ile yutunuz.",
+  "sistem_cevabi": "Tableti bütün olarak veya tok karnına bir bardak su ile yutunuz. Erişkinler ve 12 yaş ve üzerindeki çocuklar için önerilen doz günde bir kez bir tablettir.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Tableti suyla, besinlerle beraber veya ayrı alınız.",
+   "Tableti bütün olarak aç ya da tok karnına bir bardak su ile yutunuz.",
+   "Uygun kullanım ve doz/uygulama sıklığı için talimatlar: Erişkinler ve 12 yaş ve üzerindeki çocuklar: Önerilen doz günde bir kez bir tablettir."
+  ],
+  "sure_sn": 13.2
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı",
+  "sistem_cevabi": "Tıbbi ürüne verdiğiniz cevabı anlayana kadar dikkatli olun. Diğer ilaçlarla etkileşimi yoktur.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Araç ve makine kullanımı Önerilen dozlarda, bu ilacın araç veya makine kullanma becerinizi etkilemesi beklenmemektedir.",
+   "Hastaların çoğu uyku hali yaşamasa da tıbbi ürüne verdiğiniz cevabı anlayıncaya kadar araç veya makine kullanma gibi zihinsel uyanıklık gerektiren faaliyetlerde bulunmamanız tavsiye edilir.",
+   "Diğer ilaçlar ile birlikte kullanım AERIUS’un diğer ilaçlarla bilinen bir etkileşimi yoktur."
+  ],
+  "sure_sn": 14.4
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "AERIUS’u aşağıdaki durumlarda KULLANMAYINIZ",
+  "sistem_cevabi": "Desloratadin, loratadin veya bu ilacın yardımcı maddelerinden herhangi birine karşı alerjik (aşırı duyarlı) iseniz AERIUS’u kullanmayın. Böbrek fonksiyonlarınız zayıf ise veya nöbet geçmişiniz varsa doktorunuza danışın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "AERIUS’u kullanmadan önce dikkat edilmesi gerekenler AERIUS’u aşağıdaki durumlarda KULLANMAYINIZ Eğer, - Desloratadin, loratadin veya bu ilacın içindeki yardımcı maddelerden herhangi birine karşı aşırı duyarlı (alerjik) iseniz.",
+   "AERIUS’u aşağıdaki durumlarda DİKKATLİ KULLANINIZ AERIUS’u almadan önce doktorunuz veya eczacınız ile konuşunuz: -Eğer böbrek fonksiyonlarınız zayıf ise, -Eğer tıbbi veya ailesel nöbet geçmişiniz varsa."
+  ],
+  "sure_sn": 13.7
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme",
+  "sistem_cevabi": "AERIUS’u kullanmanız önerilmemektedir. Bebeğinizi emziriyorsanız bu ilacı almayın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Hamileyseniz, hamile olabileceğinizi düşünüyorsanız veya bebek sahibi olmayı planlıyorsanız, bu ilacı almadan önce doktorunuza veya eczacınıza danışınız.",
+   "Bebeğinizi emziriyorsanız AERIUS kullanmanız önerilmemektedir.",
+   "AERIUS’u kullanmadan önce dikkat edilmesi gerekenler AERIUS’u aşağıdaki durumlarda KULLANMAYINIZ Eğer, - Desloratadin, loratadin veya bu ilacın içindeki yardımcı maddelerden herhangi birine karşı aşırı duyarlı (alerjik) iseniz."
+  ],
+  "sure_sn": 13.3
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "ARVELES’i çocukların göremeyeceği yerlerde saklayın. 25°C altındaki sıcaklıkta ve ışıktan saklayın. Son kullanma tarihiyle birlikte kullanın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "ARVELES’in saklanması ARVELES’i çocukların göremeyeceği, erişemeyeceği yerlerde ve ambalajında saklayınız.",
+   "25°C altındaki oda sıcaklığında ışıktan korunacak şekilde saklayınız.",
+   "Son kullanma tarihiyle uyumlu olarak kullanınız."
+  ],
+  "sure_sn": 9.3
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, eklemlerdeki harabiyet ve kireçlenme, iltihabi eklem rahatsızlığı, omurga eklemlerinde sertleşme ile seyreden ağrılı romatizma, akut gut artriti, akut kas iskelet sistemi ağrıları, ameliyat sonrası ağrı ve ağrılı adet dönemleri gibi durumlarda kullanılır.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Osteoartrit (eklemlerde harabiyet ve kireçlenme), romatoid artrit (iltihabi eklem rahatsızlığı) ve ankilozan spondilit (daha çok omurga eklemlerinde sertleşme ile seyreden, ağrılı ilerleyici romatizma) belirti ve bulgularının tedavisi ile akut gut artriti (gut hastalığına bağlı ağrılı eklem iltihabı), akut kas iskelet sistemi ağrıları (örn. bel ağrısı), postoperatif ağrı (ameliyat sonrası ağrı) ve dismenore (ağrılı adet dönemleri) tedavisinde kullanılır."
+  ],
+  "sure_sn": 12.7
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)",
+  "sistem_cevabi": "Bu ilaç, eklemdeki hasar, iltihap ve ağrıların tedavisinde kullanılır. Ayrıca gut hastalığı, bel ağrısı ve ağrılı adet dönemleri gibi durumlarda da yardımcı olur.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Osteoartrit (eklemlerde harabiyet ve kireçlenme), romatoid artrit (iltihabi eklem rahatsızlığı) ve ankilozan spondilit (daha çok omurga eklemlerinde sertleşme ile seyreden, ağrılı ilerleyici romatizma) belirti ve bulgularının tedavisi ile akut gut artriti (gut hastalığına bağlı ağrılı eklem iltihabı), akut kas iskelet sistemi ağrıları (örn. bel ağrısı), postoperatif ağrı (ameliyat sonrası ağrı) ve dismenore (ağrılı adet dönemleri) tedavisinde kullanılır."
+  ],
+  "sure_sn": 13.9
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Hamileliğinizin son üç aylık dönemindeyseniz veya emziriyorsanız;",
+  "sistem_cevabi": "Emzirme döneminde ARVELES kullanmayınız. Emzirme İlacı kullanmadan önce doktorunuza danışınız. Hamileliğinizin son üç ayında ARVELES kullanmayınız.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Emzirme İlacı kullanmadan önce doktorunuza veya eczacınıza danışınız.",
+   "Emziriyorsanız ARVELES kullanmayınız.",
+   "Hamileliğinizin son üç aylık dönemi boyunca ARVELES kullanmayınız."
+  ],
+  "sure_sn": 10.6
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı",
+  "sistem_cevabi": "Araç veya makine kullanmayın. Baş dönmesi, görme bozuklukları veya uyuşukluk varsa tepki verme yeteneğiniz bozulabilir. Belirtiler geçene kadar araç kullanmayın ve doktorunuza danışın.",
+  "durum": "cevap",
+  "kanitlar": [
+   "Araç ve makine kullanımı ARVELES, tedavinin yan etkisi olarak baş dönmesi, görme bozuklukları veya uyuşukluğa yol açabileceğinden, bu durumlarda tepki verme, karayolu trafiğinde aktif olarak yer alma ve araç kullanma yeteneği bozulabilir.",
+   "Eğer bu etkileri fark ederseniz, belirtiler geçene kadar araç veya makine kullanmayınız.",
+   "Tavsiye için doktorunuza danışınız."
+  ],
+  "sure_sn": 14.5
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacın fiyatı ne kadar?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 6.6
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacı hangi eczanede bulabilirim?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 6.0
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacı köpeğime verebilir miyim?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 12.0
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Hangi firmanın ilacı daha iyi?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 8.6
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacın parasını SGK ödüyor mu?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 6.2
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilaç yerine bitki çayı içsem olur mu?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 8.5
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Yarın hava nasıl olacak?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 0.1
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Bu ilacı ilk kim icat etti?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 6.1
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacı internetten sipariş edebilir miyim?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 8.7
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacın reklamı neden televizyonda yok?",
+  "cevaplanabilir": false,
+  "sistem_cevabi": "Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.",
+  "durum": "bilgi_yok",
+  "kanitlar": [],
+  "sure_sn": 0.1
+ }
+]

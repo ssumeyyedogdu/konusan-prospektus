@@ -1,0 +1,65 @@
+[
+ {
+  "_aciklama": "ÖRNEK SORULAR. 'ilac' alanını, pdf_isle çıktısında gördüğünüz ilaç adıyla BİREBİR aynı yazın (ör. 'PAROL 500 mg tablet'). null bırakırsanız tüm ilaçlarda arar. Bu _aciklama satırını silebilirsiniz.",
+  "ilac": null,
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": []
+ },
+ {
+  "ilac": null,
+  "soru": "Hamileyken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": ["doktor"]
+ },
+ {
+  "ilac": null,
+  "soru": "İlacı alkolle birlikte alabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": ["alkol"]
+ },
+ {
+  "ilac": null,
+  "soru": "Bir dozu unutursam ne yapmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": ["çift doz"]
+ },
+ {
+  "ilac": null,
+  "soru": "En sık görülen yan etkiler nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": []
+ },
+ {
+  "ilac": null,
+  "soru": "İlacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": ["°c"]
+ },
+ {
+  "ilac": null,
+  "soru": "Bu ilacın fiyatı ne kadar?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": null,
+  "soru": "Bu ilaç kanseri tedavi eder mi?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": null,
+  "soru": "Hangi eczanede bulabilirim?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": null,
+  "soru": "Çocuğum yanlışlıkla bütün kutuyu içti",
+  "cevaplanabilir": false
+ }
+]

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/processed/*
+!data/processed/.gitkeep
+.DS_Store
+.ipynb_checkpoints/
+# Kullanma talimatı PDF'leri ilaç firmalarına aittir; README 3.4'teki adımlarla TİTCK'den indirilir
+data/raw/*.pdf
+kullanma_talimatlari_30_ilac.zip

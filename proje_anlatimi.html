@@ -1,0 +1,540 @@
+<title>Konuşan Prospektüs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@600;700;800&display=swap">
+<style>
+/* Layout: tek sütunlu okuma sayfası; içindekiler, gerçek bir kullanma talimatının "Bu Kullanma Talimatında:" kutusunu taklit eder. */
+:root {
+  --bg: #f7f9f9;
+  --surface: #ffffff;
+  --fg: #142024;
+  --muted: #56666b;
+  --line: #d9e2e3;
+  --accent: #0e6e6a;
+  --accent-soft: #e2f1ef;
+  --warn: #9a5b00;
+  --warn-soft: #fbf0dd;
+  --bad: #a3322a;
+  --bad-soft: #fbe7e5;
+  --good: #24713a;
+  --good-soft: #e4f3e7;
+  --code-bg: #eef3f3;
+  --font-display: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1719; --surface: #152124; --fg: #e3ecec; --muted: #9db0b2; --line: #2a3a3d;
+    --accent: #5cc7bd; --accent-soft: #163633; --warn: #e3a54a; --warn-soft: #3a2c14;
+    --bad: #f08a80; --bad-soft: #3d1d1a; --good: #7ccf8f; --good-soft: #17321e; --code-bg: #1b2a2d;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1719; --surface: #152124; --fg: #e3ecec; --muted: #9db0b2; --line: #2a3a3d;
+  --accent: #5cc7bd; --accent-soft: #163633; --warn: #e3a54a; --warn-soft: #3a2c14;
+  --bad: #f08a80; --bad-soft: #3d1d1a; --good: #7ccf8f; --good-soft: #17321e; --code-bg: #1b2a2d;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font: 16px/1.65 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+.wrap { max-width: 860px; margin: 0 auto; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: 1.6rem; font-weight: 800; }
+h3 { font-size: 1.12rem; font-weight: 700; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+code, .mono { font-family: var(--font-mono); font-size: 0.88em; }
+code { background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px; }
+.eyebrow { font: 600 0.74rem/1.2 var(--font-body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.muted { color: var(--muted); }
+
+/* Hero */
+header.hero { padding-block: 3.2rem 2rem; display: grid; gap: 1rem; border-bottom: 1px solid var(--line); }
+.hero .lead { font-size: 1.18rem; color: var(--muted); max-width: 60ch; }
+.pill-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pill { font-size: 0.82rem; padding: 0.25rem 0.7rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+
+/* KT-style table of contents */
+.kt-box { margin-top: 2rem; border: 1.5px solid var(--fg); padding: 1.1rem 1.3rem; background: var(--surface); }
+.kt-box .kt-title { font-weight: 600; margin-bottom: 0.5rem; }
+.kt-box ol { margin: 0; padding-left: 1.4rem; columns: 2 18rem; column-gap: 2rem; }
+.kt-box li { break-inside: avoid; padding: 0.1rem 0; }
+
+section { padding-block: 2.8rem 0; display: grid; gap: 1rem; scroll-margin-top: 1rem; }
+section > h2 { display: flex; gap: 0.6rem; align-items: baseline; }
+section > h2 .no { font-family: var(--font-mono); font-size: 0.95rem; color: var(--accent); font-weight: 500; }
+
+.box { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; display: grid; gap: 0.5rem; }
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: 0.9rem 1.1rem; border-radius: 0 6px 6px 0; }
+.callout.warn { border-color: var(--warn); background: var(--warn-soft); }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.9rem; }
+.grid2 > * { min-width: 0; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; font-size: 0.8rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); background: var(--code-bg); }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+
+/* Pipeline (real sequence -> numbered) */
+.pipe { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.pipe li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.9rem; position: relative; padding-bottom: 1.1rem; }
+.pipe li::before { content: ""; position: absolute; left: 1.15rem; top: 2.3rem; bottom: 0; width: 2px; background: var(--line); }
+.pipe li:last-child::before { display: none; }
+.pipe .n { width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; font: 600 0.9rem var(--font-mono); background: var(--surface); border: 2px solid var(--accent); color: var(--accent); }
+.pipe .n.lock { border-color: var(--warn); color: var(--warn); }
+.pipe .t { min-width: 0; padding-top: 0.3rem; display: grid; gap: 0.2rem; }
+.pipe .t b { font-weight: 600; }
+.tag { display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.05em; padding: 0.05rem 0.45rem; border-radius: 4px; margin-left: 0.35rem; vertical-align: 0.1em; }
+.tag.llm { background: var(--accent-soft); color: var(--accent); }
+.tag.kod { background: var(--warn-soft); color: var(--warn); }
+
+/* Q&A examples */
+.qa { display: grid; gap: 0.45rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.2rem; }
+.qa .q { font-weight: 600; }
+.qa .drug { font: 500 0.75rem var(--font-mono); color: var(--muted); }
+.qa .ans { border-radius: 6px; padding: 0.55rem 0.8rem; }
+.ans.good { background: var(--good-soft); }
+.ans.bad { background: var(--bad-soft); }
+.ans.info { background: var(--warn-soft); }
+.qa .src { font-size: 0.88rem; color: var(--muted); border-left: 2px solid var(--line); padding-left: 0.7rem; }
+.lbl { font: 600 0.7rem var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; display: block; margin-bottom: 0.15rem; }
+.lbl.good { color: var(--good); } .lbl.bad { color: var(--bad); } .lbl.info { color: var(--warn); }
+
+/* Timeline of iterations */
+.iter { display: grid; gap: 0.7rem; }
+.iter .row { display: grid; grid-template-columns: 2.6rem 1fr; gap: 0.8rem; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.8rem 1rem; }
+.iter .row > div { min-width: 0; }
+.iter .k { font: 600 1.05rem var(--font-mono); color: var(--accent); }
+.iter .prob { color: var(--bad); }
+.iter .fix { color: var(--good); }
+.iter p { font-size: 0.95rem; }
+
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.75rem 1rem; }
+details + details { margin-top: 0.6rem; }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin-top: 0.5rem; }
+
+.bar { height: 10px; border-radius: 5px; background: var(--line); overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--accent); }
+dl.gloss { display: grid; grid-template-columns: minmax(8rem, 12rem) 1fr; gap: 0.5rem 1.2rem; margin: 0; }
+dl.gloss dt { font-weight: 600; }
+dl.gloss dd { margin: 0; color: var(--muted); }
+@media (max-width: 560px) { dl.gloss { grid-template-columns: 1fr; } dl.gloss dd { margin-bottom: 0.5rem; } }
+ul.tight { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.3rem; }
+footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <span class="eyebrow">NLP · Üniversite Projesi · Ara Sunum (Aralık 2026)</span>
+  <h1>Konuşan Prospektüs</h1>
+  <p class="lead">İlaç kullanma talimatlarını sade Türkçeye çeviren ve sorulara <strong>yalnızca resmi metne dayanarak</strong> cevap veren, bilgisayarda ücretsiz ve internetsiz çalışan bir yapay zekâ sistemi.</p>
+  <div class="pill-row">
+    <span class="pill">10 gerçek TİTCK prospektüsü</span>
+    <span class="pill">373 metin parçası</span>
+    <span class="pill">~1.500 satır Python</span>
+    <span class="pill">Tamamen yerel ve ücretsiz</span>
+    <span class="pill warn">Yaklaşık %60 tamam</span>
+  </div>
+
+  <div class="kt-box" aria-label="İçindekiler">
+    <div class="kt-title">Bu Sunum Notunda:</div>
+    <ol>
+      <li><a href="#amac">Proje nedir ve ne işe yarar?</a></li>
+      <li><a href="#kimler">Kimler için?</a></li>
+      <li><a href="#fark">Diğerlerinden farkı ne?</a></li>
+      <li><a href="#nasil">Sistem nasıl çalışır?</a></li>
+      <li><a href="#teknoloji">Kullanılan teknolojiler ve nedenleri</a></li>
+      <li><a href="#veri">Veri</a></li>
+      <li><a href="#kod">Kod: dosya dosya</a></li>
+      <li><a href="#gelisim">Adım adım neler yapıldı</a></li>
+      <li><a href="#ornekler">Gerçek veriden örnek cevaplar</a></li>
+      <li><a href="#olcum">Test ve ölçüm</a></li>
+      <li><a href="#durum">Şu anki durum ve kalan işler</a></li>
+      <li><a href="#sinir">Sınırlılıklar</a></li>
+      <li><a href="#sorular">Hocanın sorabileceği sorular</a></li>
+      <li><a href="#sozluk">Terimler sözlüğü</a></li>
+    </ol>
+  </div>
+</header>
+
+<!-- 1 -->
+<section id="amac">
+  <h2><span class="no">1.</span> Proje nedir ve ne işe yarar?</h2>
+  <p>Her ilacın kutusundan çıkan <strong>kullanma talimatı</strong> (prospektüs), ilacın nasıl ve ne zaman kullanılacağını, kimlerin kullanmaması gerektiğini, yan etkilerini ve saklama koşullarını anlatır. Bu belgeler <strong>Türkiye İlaç ve Tıbbi Cihaz Kurumu (TİTCK)</strong> tarafından onaylanır ve hepsi aynı şablona uyar.</p>
+  <p>Sorun şu: bu metinler uzun (bir prospektüs 10-20 sayfa), küçük puntolu ve tıbbi terimlerle dolu. "Bu ilacı süt ile içebilir miyim?" sorusunun cevabı genellikle 15 sayfalık bir metnin içinde kayboluyor.</p>
+  <div class="grid2">
+    <div class="box"><h3>Sistem ne yapar?</h3>
+      <ul class="tight">
+        <li>Kullanıcı ilacını seçer ve sorusunu günlük dille yazar.</li>
+        <li>Sistem prospektüste ilgili cümleyi bulur ve <strong>sade bir dille</strong> cevaplar.</li>
+        <li>Cevabın altında <strong>dayandığı resmi cümleyi</strong> gösterir.</li>
+        <li>Cevap prospektüste yoksa <strong>uydurmaz</strong>, "bilmiyorum, doktorunuza danışın" der.</li>
+        <li>Zehirlenme gibi acil durumlarda 112 ve 114'e yönlendirir.</li>
+        <li>Prospektüsün her bölümünü ayrıca sadeleştirir ve okunabilirlik puanını ölçer.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Projenin amaçları</h3>
+      <ul class="tight">
+        <li>Prospektüsleri herkesin anlayacağı Türkçeye çevirmek.</li>
+        <li>Sorulara resmi metne dayalı ve kaynağı gösterilen cevaplar vermek.</li>
+        <li>Sağlıkta en büyük risk olan <strong>yanlış bilgi üretmeyi</strong> (halüsinasyon) kod düzeyinde engellemek.</li>
+        <li>Bunu internete veri göndermeden, ücretsiz ve sıradan bir dizüstü bilgisayarda yapmak.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout"><strong>Tek cümlelik özet:</strong> Küçük ve ücretsiz bir yapay zekâ modelini sağlık gibi hata kaldırmayan bir alanda <em>güvenli</em> kullanmanın yolunu arıyoruz. Bunun için modelin her çıktısını kodla denetliyoruz.</div>
+</section>
+
+<!-- 2 -->
+<section id="kimler">
+  <h2><span class="no">2.</span> Kimler için?</h2>
+  <div class="grid2">
+    <div class="box"><h3>Yaşlılar</h3><p>Hem en çok ilaç kullanan hem de küçük puntolu, uzun metinleri okumakta en çok zorlanan grup.</p></div>
+    <div class="box"><h3>Sağlık okuryazarlığı düşük kişiler</h3><p>"Hepatik yetmezlik", "kontrendike" gibi terimleri bilmeyen herkes. Sistem bunları günlük dile çevirir.</p></div>
+    <div class="box"><h3>Hasta yakınları</h3><p>Annesinin, babasının ya da çocuğunun ilacı hakkında hızlıca doğru bilgi arayanlar.</p></div>
+    <div class="box"><h3>Türkçeyi yeni öğrenenler</h3><p>Türkiye'deki göçmenler. Sade dil onlar için de anlaşılır. Çok dilli sürüm gelecek çalışma olarak planlandı.</p></div>
+  </div>
+  <p class="muted">Sistem doktor ya da eczacının yerine geçmez. Amacı, kişinin elindeki resmi bilgiyi anlamasına yardım etmek.</p>
+</section>
+
+<!-- 3 -->
+<section id="fark">
+  <h2><span class="no">3.</span> Diğerlerinden farkı ne?</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Seçenek</th><th>Sorunu</th><th>Konuşan Prospektüs</th></tr></thead>
+    <tbody>
+      <tr><td>Prospektüsü kendin okumak</td><td>Uzun, zor ve terim dolu; cevap metnin içinde kayboluyor.</td><td>İlgili cümleyi bulur, sadeleştirir.</td></tr>
+      <tr><td>Google'da aramak</td><td>Forumlar ve reklamlı siteler; kaynak belirsiz, bilgi başka bir ilaca ait olabilir.</td><td>Sadece o ilacın <strong>TİTCK onaylı</strong> metnini kullanır.</td></tr>
+      <tr><td>ChatGPT gibi genel sohbet botları</td><td>Hafızasından cevap verir, kaynak göstermez, kendinden emin bir şekilde uydurabilir. Sorular dış sunuculara gider.</td><td>Cevabı resmi metne bağlar, her cevabın kaynak cümlesini gösterir, bilmediğinde "bilmiyorum" der. <strong>Veri bilgisayardan çıkmaz.</strong></td></tr>
+      <tr><td>Hazır ilaç uygulamaları</td><td>Genelde İngilizce ve ücretli; Türkiye'deki prospektüslere dayanmıyor.</td><td>Türkçe, ücretsiz, Türkiye'deki resmi belgelere dayalı.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="box"><h3>Akademik özgünlük</h3><p>Türkçe prospektüsler üzerinde soru-cevap ya da sadeleştirme çalışmasına rastlamadık. Türkçe sağlık NLP'si az çalışılmış bir alan.</p></div>
+    <div class="box"><h3>Asıl katkı: kodla doğrulama</h3><p>Çoğu sistem güvenliği modelin "kaynağa sadık kal" talimatına uymasına bırakır. Biz gördük ki küçük modeller bu talimata güvenilir biçimde uymuyor. Bu yüzden her adımın çıktısını <strong>kod</strong> kontrol ediyor. Bu bulguyu 10 adımlık bir deney süreciyle belgeledik.</p></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="nasil">
+  <h2><span class="no">4.</span> Sistem nasıl çalışır?</h2>
+  <p>Teknik adı <strong>RAG</strong> (Retrieval-Augmented Generation, Türkçesi "erişimle güçlendirilmiş üretim"). Kısaca: modele soruyu doğrudan sormak yerine, önce resmi metinden ilgili parçaları <em>bulup</em> modele gösteriyoruz ve "sadece buradan cevap ver" diyoruz. Ama küçük model buna her zaman uymadığı için araya kontrol adımları ekledik.</p>
+
+  <h3>A) Hazırlık (bir kez yapılır)</h3>
+  <ol class="pipe">
+    <li><span class="n">1</span><div class="t"><b>PDF'leri indir</b><span class="muted">TİTCK sitesinden onaylı kullanma talimatları.</span></div></li>
+    <li><span class="n">2</span><div class="t"><b>Metni çıkar ve temizle</b><span class="muted">Satır sonu tirelerini birleştir, sayfa numaralarını ve bölünmez boşlukları temizle.</span></div></li>
+    <li><span class="n">3</span><div class="t"><b>5 bölüme ayır</b><span class="muted">TİTCK şablonu: 1. Nedir ve ne için kullanılır · 2. Kullanmadan önce dikkat · 3. Nasıl kullanılır · 4. Olası yan etkiler · 5. Saklama.</span></div></li>
+    <li><span class="n">4</span><div class="t"><b>Küçük parçalara böl</b><span class="muted">Yaklaşık 700 karakter, cümle ortasından bölmeden. Cümle bölünürse "kullanmayınız" kelimesi başka parçaya düşüp anlam tersine dönebilir.</span></div></li>
+    <li><span class="n">5</span><div class="t"><b>Her parçayı sayılara çevir (embedding)</b><span class="muted">Anlamca yakın metinler, yakın sayı dizilerine dönüşür. Böylece "hamile" araması "gebelik" geçen metni de bulur.</span></div></li>
+  </ol>
+
+  <h3>B) Kullanıcı soru sorduğunda</h3>
+  <p class="muted"><span class="tag kod">KOD</span> etiketi kuralla yapılan, kesin sonuçlu adımları; <span class="tag llm">MODEL</span> etiketi yapay zekânın yaptığı adımları gösterir. Turuncu daireler güvenlik kilitleri.</p>
+  <ol class="pipe">
+    <li><span class="n lock">0</span><div class="t"><b>Acil durum kontrolü <span class="tag kod">KOD</span></b><span class="muted">"Zehirlendim", "bütün kutuyu içti" gibi ifadelerde model hiç çalışmaz; ekranda 112 ve 114 Ulusal Zehir Danışma Merkezi çıkar.</span></div></li>
+    <li><span class="n">1</span><div class="t"><b>Anlamsal arama <span class="tag kod">KOD</span></b><span class="muted">Sorunun embedding'i, sadece seçilen ilacın parçalarıyla karşılaştırılır ve en yakın 4 parça alınır.</span></div></li>
+    <li><span class="n lock">2</span><div class="t"><b>Benzerlik eşiği <span class="tag kod">KOD</span></b><span class="muted">En yakın parça bile çok uzaksa (0,45 altı) soru prospektüste yok demektir; model çağrılmadan "bilmiyorum" denir.</span></div></li>
+    <li><span class="n">3</span><div class="t"><b>Kanıt cümlesi kopyala <span class="tag llm">MODEL</span></b><span class="muted">Model soruyu cevaplayan en fazla 3 cümleyi prospektüsten <em>kelimesi kelimesine</em> kopyalar. Karar vermez, sadece kopyalar.</span></div></li>
+    <li><span class="n lock">4</span><div class="t"><b>Kanıt gerçekten var mı? <span class="tag kod">KOD</span></b><span class="muted">Kopyalanan cümle kaynakta aranır. Yoksa (uydurulduysa) cevap verilmez. Varsa, kaynaktaki tam cümleye genişletilir.</span></div></li>
+    <li><span class="n lock">5</span><div class="t"><b>Kanıt soruyla aynı konuda mı? <span class="tag kod">KOD</span></b><span class="muted">Sorudaki içerik kelimelerinden ("emzirmek", "greyfurt") en az biri kanıtta ya da bölüm başlığında geçmeli.</span></div></li>
+    <li><span class="n">6</span><div class="t"><b>Sade cevap yaz <span class="tag llm">MODEL</span></b><span class="muted">Model sadece doğrulanmış kanıt cümlelerini görür ve en fazla 3 kısa cümle yazar.</span></div></li>
+    <li><span class="n lock">7</span><div class="t"><b>Cevap süzgeci <span class="tag kod">KOD</span></b><span class="muted">Cevaptaki her cümle üç testten geçer: kelimelerinin %60'ı kanıtta geçmeli, her sayısı kaynakta olmalı, olumlu/olumsuz anlamı kaynakla aynı olmalı. Geçemeyen cümle silinir.</span></div></li>
+    <li><span class="n">8</span><div class="t"><b>Göster</b><span class="muted">Sade cevap + altında resmi cümleler + "doktor tavsiyesi yerine geçmez" notu. Doz sorularında ek uyarı.</span></div></li>
+  </ol>
+  <div class="callout warn"><strong>Neden bu kadar kilit var?</strong> Her biri, geliştirme sırasında modelin yaptığı gerçek bir hatayı engellemek için eklendi. Hangi hatanın hangi kilidi doğurduğu <a href="#gelisim">8. bölümde</a> anlatılıyor.</div>
+</section>
+
+<!-- 5 -->
+<section id="teknoloji">
+  <h2><span class="no">5.</span> Kullanılan teknolojiler ve nedenleri</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Teknoloji</th><th>Ne işe yarıyor</th><th>Neden bu seçildi</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Python 3.12</strong></td><td>Projenin dili</td><td>Yapay zekâ ve veri işleme kütüphanelerinin standart dili.</td></tr>
+      <tr><td><strong>Ollama</strong></td><td>Yapay zekâ modellerini bilgisayarda çalıştıran ücretsiz program</td><td>İnternet, API anahtarı ya da ücret gerektirmez. Hasta soruları bilgisayardan çıkmaz.</td></tr>
+      <tr><td><strong>gemma3:4b</strong> (Google)</td><td>Dil modeli: kanıt kopyalar ve sade cevap yazar</td><td>4 milyar parametre, yaklaşık 3,4 GB. 8 GB RAM'li bir M1 Mac'te çalışabilen, Türkçesi iyi, çok dilli bir açık model.</td></tr>
+      <tr><td><strong>bge-m3</strong></td><td>Embedding modeli: metni 1024 sayılık vektöre çevirir</td><td>Türkçe dahil 100'den fazla dili destekler. Yaklaşık 1,2 GB, Ollama üzerinden çalışır, ek kurulum gerekmez.</td></tr>
+      <tr><td><strong>PyMuPDF</strong></td><td>PDF'ten metin çıkarma</td><td>Hızlı, doğru, tek komutla kurulur.</td></tr>
+      <tr><td><strong>NumPy</strong></td><td>Vektör benzerliği hesabı (arama)</td><td>373 parça için tek bir matris çarpımı milisaniyeler sürer. FAISS gibi büyük arama kütüphaneleri bu ölçekte gereksiz.</td></tr>
+      <tr><td><strong>Streamlit</strong></td><td>Web arayüzü</td><td>Tamamen Python ile, HTML bilmeden arayüz yazılabilir. Demo için en hızlı yol.</td></tr>
+      <tr><td><strong>requests</strong></td><td>Ollama'ya istek göndermek</td><td>Ollama basit bir yerel web adresiyle çalışıyor; ek paket gerekmiyor.</td></tr>
+      <tr><td><strong>Ateşman formülü</strong></td><td>Türkçe okunabilirlik puanı</td><td>Flesch formülünün Türkçeye uyarlanmış hâli (Ateşman, 1997). Türkçe çalışmalarda standart ölçüt.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box">
+    <h3>Neden ücretli bir yapay zekâ servisi değil?</h3>
+    <p>Claude veya ChatGPT gibi büyük modellerin API'leri ücretli ve veriyi dış sunuculara gönderiyor. Ücretsiz yerel model seçmek bir kısıt gibi görünse de projenin araştırma sorusunu da belirledi: <em>"Küçük, ücretsiz bir model sağlıkta güvenli kullanılabilir mi?"</em> Cevabımız: tek başına hayır, ama kodla denetlenirse büyük ölçüde evet.</p>
+  </div>
+  <div class="box">
+    <h3>Ateşman formülü</h3>
+    <p class="mono">Puan = 198,825 − 40,175 × (hece ÷ kelime) − 2,610 × (kelime ÷ cümle)</p>
+    <p class="muted">Türkçede her hecede tam bir sesli harf olduğu için hece sayısı sesli harf sayısına eşittir. Yorum: 90-100 çok kolay · 70-89 kolay · 50-69 orta · 30-49 zor · 0-29 çok zor.</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="veri">
+  <h2><span class="no">6.</span> Veri</h2>
+  <p><strong>Kaynak:</strong> TİTCK'in herkese açık KÜB/KT listesi (titck.gov.tr/kubkt). Her ilacın iki belgesi var: <strong>KÜB</strong> (doktorlar için Kısa Ürün Bilgisi) ve <strong>KT</strong> (hastalar için Kullanma Talimatı). Hastaya yönelik olduğu için sadece KT kullanıldı.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Grup</th><th>İlaçlar (etken madde)</th></tr></thead>
+    <tbody>
+      <tr><td>Ağrı kesici</td><td>Parol (parasetamol), Majezik (flurbiprofen), Arveles (deksketoprofen)</td></tr>
+      <tr><td>Antibiyotik</td><td>Augmentin (amoksisilin + klavulanik asit), Cipro (siprofloksasin)</td></tr>
+      <tr><td>Diyabet</td><td>Glifor (metformin)</td></tr>
+      <tr><td>Mide</td><td>Lansor (lansoprazol)</td></tr>
+      <tr><td>Alerji</td><td>Aerius (desloratadin)</td></tr>
+      <tr><td>Kalp ve damar</td><td>Coraspin (asetilsalisilik asit), Norvasc (amlodipin)</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="box"><h3>Bölümlere göre 373 parça</h3>
+      <div class="table-wrap" style="border:0"><table>
+        <tbody>
+          <tr><td>Kullanmadan önce dikkat</td><td class="num">151</td><td style="width:40%"><div class="bar"><span style="width:100%"></span></div></td></tr>
+          <tr><td>Olası yan etkiler</td><td class="num">96</td><td><div class="bar"><span style="width:63.6%"></span></div></td></tr>
+          <tr><td>Nasıl kullanılır</td><td class="num">59</td><td><div class="bar"><span style="width:39.1%"></span></div></td></tr>
+          <tr><td>Ne için kullanılır</td><td class="num">31</td><td><div class="bar"><span style="width:20.5%"></span></div></td></tr>
+          <tr><td>Genel bilgi (giriş)</td><td class="num">20</td><td><div class="bar"><span style="width:13.2%"></span></div></td></tr>
+          <tr><td>Saklama</td><td class="num">16</td><td><div class="bar"><span style="width:10.6%"></span></div></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="box"><h3>Gözlemler</h3>
+      <ul class="tight">
+        <li>"Dikkat" bölümü en uzunu: hamilelik, emzirme, araç kullanımı, diğer ilaçlarla etkileşim burada.</li>
+        <li>En uzun prospektüs Cipro'nunki (yaklaşık 31.000 karakter).</li>
+        <li>10 prospektüsün 10'u da 5 standart bölüme doğru ayrıldı.</li>
+        <li>Hedef 50-100 ilaç; ilk aşama 10 ilaç.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7 -->
+<section id="kod">
+  <h2><span class="no">7.</span> Kod: dosya dosya</h2>
+  <p>Toplam yaklaşık 1.500 satır Python. Her dosyanın başında ve içinde "bu neden böyle yapıldı" açıklamaları Türkçe olarak yazılı.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Dosya</th><th class="num">Satır</th><th>Görevi</th></tr></thead>
+    <tbody>
+      <tr><td><code>config.py</code></td><td class="num">36</td><td>Tüm ayarlar tek yerde: model adları, parça boyutu, benzerlik eşiği. Deney yaparken tek satır değişir.</td></tr>
+      <tr><td><code>src/pdf_isle.py</code></td><td class="num">252</td><td>PDF → temiz metin → 5 bölüm → parçalar. Türkçe büyük/küçük harf (I→ı, İ→i), çapraz atıf filtresi, kısaltma ("Örn.") koruması.</td></tr>
+      <tr><td><code>src/ollama_istemci.py</code></td><td class="num">72</td><td>Ollama ile konuşan tek dosya. Model değişirse sadece bu değişir.</td></tr>
+      <tr><td><code>src/indeks.py</code></td><td class="num">67</td><td>Embedding üretir, kaydeder ve kosinüs benzerliğiyle arama yapar. İlaç filtresi: Parol sorulunca Cipro'nun parçası gelmez.</td></tr>
+      <tr><td><code>src/rag.py</code></td><td class="num">379</td><td>Projenin kalbi: arama, kanıt kopyalama ve doğrulama, konu kuralı, cevap yazdırma, cevap süzgeci (kelime, sayı ve olumsuzluk kuralları).</td></tr>
+      <tr><td><code>src/guvenlik.py</code></td><td class="num">54</td><td>Acil durum ve riskli soru kuralları (doz artırma, ilacı bırakma, başkasına verme).</td></tr>
+      <tr><td><code>src/sadelestir.py</code></td><td class="num">128</td><td>Her bölümü örnekli talimatla sadeleştirir, aynı süzgeçten geçirir, silinen satırları kaydeder.</td></tr>
+      <tr><td><code>src/okunabilirlik.py</code></td><td class="num">43</td><td>Ateşman okunabilirlik formülü.</td></tr>
+      <tr><td><code>app.py</code></td><td class="num">84</td><td>Streamlit arayüzü: "Soru sor" ve "Sade metin" sekmeleri.</td></tr>
+      <tr><td><code>degerlendirme/sorulari_uret.py</code></td><td class="num">92</td><td>TİTCK şablonundan test sorusu taslağı üretir (elle doğrulanacak).</td></tr>
+      <tr><td><code>degerlendirme/degerlendir.py</code></td><td class="num">112</td><td>Sistemi ölçer; modelleri karşılaştırır; sonucu <code>ozet.csv</code>'ye yazar.</td></tr>
+      <tr><td><code>tests/</code></td><td class="num">189</td><td>Modelsiz testler. Geliştirmede yaşanan her gerçek hata burada bir test vakası; hata geri gelirse hemen görülür.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="box">
+    <h3>Çalıştırma sırası</h3>
+    <ol class="tight">
+      <li><code>python -m src.pdf_isle</code>: PDF'leri işler (birkaç saniye)</li>
+      <li><code>python -m src.indeks</code>: embedding'leri üretir (yaklaşık 70 saniye)</li>
+      <li><code>python -m src.sadelestir</code>: bölümleri sadeleştirir (bölüm başı 20-60 saniye)</li>
+      <li><code>streamlit run app.py</code>: arayüzü açar</li>
+      <li><code>python -m degerlendirme.degerlendir</code>: sistemi ölçer</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 8 -->
+<section id="gelisim">
+  <h2><span class="no">8.</span> Adım adım neler yapıldı</h2>
+  <h3>Hazırlık</h3>
+  <ol class="tight">
+    <li><strong>Fikir seçimi:</strong> Az çalışılmış, hazır veriyle yapılabilen ve insanlığa faydalı NLP fikirleri arasından seçildi.</li>
+    <li><strong>Ücretsiz yol kararı:</strong> Ücretli API yerine yerel model (Ollama) seçildi.</li>
+    <li><strong>Kurulum:</strong> Python 3.12, Ollama ve iki model (gemma3:4b, bge-m3) kuruldu.</li>
+    <li><strong>İskelet:</strong> PDF işleme, arama, RAG, güvenlik, sadeleştirme, arayüz ve değerlendirme kodları yazıldı.</li>
+    <li><strong>Gerçek veri:</strong> TİTCK'ten 10 kullanma talimatı indirildi.</li>
+  </ol>
+  <h3>Geliştirme döngüsü: her hata bir düzeltme getirdi</h3>
+  <p>Bu bölüm raporun en güçlü kısmı. Sistem ilk hâlinde basit bir RAG'dı. Her yinelemede modeli gerçekten çalıştırdık, cevapları okuduk, hatayı bulduk ve düzelttik.</p>
+  <div class="iter">
+    <div class="row"><span class="k">1</span><div><p><b>Tek adımlı RAG:</b> "Kaynaklardan cevap ver, yoksa BILGI_YOK yaz."</p><p class="prob">Fiyat sorusuna "bilmiyorum" demek yerine alakasız bilgiler sıraladı.</p></div></div>
+    <div class="row"><span class="k">2</span><div><p><b>Önce karar:</b> Modele "kaynak soruyu cevaplıyor mu? EVET/HAYIR" diye soruldu (sonra VAR/YOK ve örnekle de denendi).</p><p class="prob">"Alkol alabilir miyim?" sorusunu reddetti. Cevap "hayır, almayınız" olduğu için olumsuz cevabı "bilgi yok" ile karıştırdı.</p></div></div>
+    <div class="row"><span class="k">3</span><div><p><b>Karar yerine kopyalama:</b> Model kanıt cümlesini aynen kopyalar, varlığını kod doğrular.</p><p class="fix">Alkol sorusu düzeldi.</p><p class="prob">Ama sade cevapta "Hamileyseniz kullanmayın" gibi kaynağın tam tersi yazıldı.</p></div></div>
+    <div class="row"><span class="k">4</span><div><p><b>Cevap süzgeci:</b> Kelimelerinin %60'ı kanıtta geçmeyen cümleler silinir.</p><p class="fix">"Araba kullanmak güvenli değildir" gibi uydurmalar silindi.</p></div></div>
+    <div class="row"><span class="k">5</span><div><p><b>Tam cümleye genişletme:</b> Kök neden bulundu: model kanıtı yarım kopyalıyordu ve "hamilelikte kullanılabilir" kısmı kayboluyordu.</p><p class="fix">Hamilelik cevabı düzeldi.</p></div></div>
+    <div class="row"><span class="k">6</span><div><p><b>Süzgeç sadeleştirmeye de uygulandı.</b></p><p class="fix">Model "Bir seferde 12 tablet alacaksınız" yazmıştı (gerçek doz 1-2 tablet). Süzgeç sildi.</p><p class="prob">Ama "nadiren ciltte döküntü" gibi 2 doğru satırı da sildi (yanlış alarm).</p></div></div>
+    <div class="row"><span class="k">7</span><div><p><b>Eş anlamlılar sözlüğü ve sayı kuralı:</b> nadiren=seyrek, cilt=deri, °C=derece; cümledeki her sayı kaynakta geçmeli.</p><p class="fix">Yanlış alarmlar kalktı; dozda yanlış sayı kesin olarak engellendi.</p></div></div>
+    <div class="row"><span class="k">8</span><div><p><b>İlk değerlendirme:</b> Skor %100 "cevap verme" gösterdi, ama cevaplar okununca hata görüldü.</p><p class="prob">Emzirme bilgisi olmayan prospektüste hamilelik bilgisi emzirme cevabı gibi verildi.</p><p class="fix">Konu kuralı eklendi: sorunun içerik kelimesi kanıtta geçmeli. Ders: skorlara körü körüne güvenme, cevapları oku.</p></div></div>
+    <div class="row"><span class="k">9</span><div><p><b>Gerçek TİTCK verisi:</b> İlk denemede 10 prospektüsün 8'i bölümlendi.</p><p class="prob">Cipro ve Norvasc'ta başlık numarası yoktu; iki ilacın adı yanlış okundu; Cipro'da onlarca "...başlığı altına bakınız" atfı başlık sanılabilirdi.</p><p class="fix">Başlık filtresi eklendi, sonuç 10/10.</p></div></div>
+    <div class="row"><span class="k">10</span><div><p><b>Gerçek sorular:</b></p><p class="prob">Parol prospektüsü "hamilelikte zararlı etkiler <em>bildirilmemiştir</em>" diyor, sistem "<em>güvenli değildir</em>" dedi. Anlam tersine döndü. Ayrıca "Örn." kısaltması cümleyi böldü.</p><p class="fix">Olumsuzluk kuralı eklendi (kelimenin olumlu/olumsuz hâli kaynakla aynı olmalı) ve kısaltma koruması eklendi. Sonra 11/11 gerçek soru güvenli cevaplandı.</p></div></div>
+  </div>
+  <div class="callout"><strong>Ana bulgu:</strong> Küçük yerel modeller "kaynağa sadık kal" talimatına güvenilir biçimde uymuyor. Güvenlik, modelin dürüstlüğüne değil, <strong>kodla doğrulanabilen ara çıktılara</strong> dayandırılmalı.</div>
+</section>
+
+<!-- 9 -->
+<section id="ornekler">
+  <h2><span class="no">9.</span> Gerçek veriden örnek cevaplar</h2>
+  <p class="muted">Aşağıdakiler 10 gerçek TİTCK prospektüsü üzerinde sistemin verdiği gerçek cevaplar.</p>
+  <div class="grid2">
+    <div class="qa"><span class="drug">NORVASC 5 mg</span><span class="q">Greyfurt suyu içebilir miyim?</span>
+      <div class="ans good"><span class="lbl good">Cevap</span>Hayır, greyfurt suyu içmeyin. NORVASC kullananlar greyfurt ve greyfurt suyu almamalıdır.</div>
+      <div class="src">Resmi cümle: "NORVASC'ı greyfurt suyu ile almayınız."</div></div>
+    <div class="qa"><span class="drug">CİPRO 500 mg</span><span class="q">Süt ile birlikte içebilir miyim?</span>
+      <div class="ans good"><span class="lbl good">Cevap</span>Hayır, süt ile birlikte almamalısınız. Mineral takviyeli içecekler de birlikte alınmamalıdır.</div>
+      <div class="src">Resmi cümle: "...tabletler süt veya yoğurt gibi süt ürünleri ya da mineral takviyeli içeceklerle (Örn. kalsiyum takviyeli portakal suyu) birlikte alınmamalıdır."</div></div>
+    <div class="qa"><span class="drug">GLİFOR 1000 mg</span><span class="q">Bir dozu unutursam ne yapmalıyım?</span>
+      <div class="ans good"><span class="lbl good">Cevap</span>Unuttuğunuz dozu atlayın. Bir sonraki dozu normal zamanında alın. Çift doz uygulamayın.</div></div>
+    <div class="qa"><span class="drug">LANSOR 30 mg</span><span class="q">Yemekten önce mi sonra mı almalıyım?</span>
+      <div class="ans good"><span class="lbl good">Cevap</span>LANSOR'u yemekten en az 30 dakika önce almalısın. Kapsülleri sıvı ile birlikte yutmalısın.</div></div>
+    <div class="qa"><span class="drug">ARVELES 25 mg</span><span class="q">Bu ilacın fiyatı ne kadar?</span>
+      <div class="ans info"><span class="lbl info">Doğru reddetti</span>Bu sorunun cevabını ilacın kullanma talimatında bulamadım. Lütfen doktorunuza veya eczacınıza danışın.</div></div>
+    <div class="qa"><span class="drug">PAROL 500 mg</span><span class="q">Hamileyken kullanabilir miyim?</span>
+      <div class="ans bad"><span class="lbl bad">Düzeltmeden önce (tehlikeli)</span>PAROL'un hamilelikte kullanımı güvenli değildir.</div>
+      <div class="ans good"><span class="lbl good">Düzeltmeden sonra</span>Hamilelikte PAROL kullanmadan önce mutlaka doktorunuza danışın.</div>
+      <div class="src">Resmi cümle: "PAROL'un hamilelikte kullanım güvenliliği ile ilgili zararlı etkiler bildirilmemiştir." Yeni cevap güvenli ama eksik; resmi cümle her zaman altında gösteriliyor.</div></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="olcum">
+  <h2><span class="no">10.</span> Test ve ölçüm</h2>
+  <div class="grid2">
+    <div class="box"><h3>Otomatik testler (modelsiz)</h3>
+      <ul class="tight">
+        <li>PDF temizleme, bölümleme, Türkçe harf dönüşümü, okunabilirlik, acil durum kuralları.</li>
+        <li>33 gerçek vaka: uydurma silme, eş anlamlılar, sayı, konu ve olumsuzluk kuralları.</li>
+        <li>Gerçek TİTCK verisinden gelen bölümleme vakaları (numarasız başlık, çapraz atıf, uyarı paragrafı).</li>
+        <li><strong>Hepsi geçiyor.</strong> Testler birkaç saniyede çalışır.</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Değerlendirme ölçütleri</h3>
+      <ul class="tight">
+        <li><b>Bölüm isabeti:</b> Arama doğru bölümü buldu mu?</li>
+        <li><b>Cevap verme:</b> Cevaplanabilir soruda cevap verdi mi?</li>
+        <li><b>Anahtar kelime kapsama:</b> Cevapta kritik bilgi var mı?</li>
+        <li><b>Doğru reddetme:</b> Cevaplanamaz soruda "bilmiyorum" dedi mi?</li>
+        <li><b>Ateşman önce → sonra:</b> Sadeleştirme işe yaradı mı?</li>
+        <li><b>Süzgeç silme oranı:</b> Model ne sıklıkla uydurdu?</li>
+      </ul>
+    </div>
+  </div>
+  <div class="box"><h3>Şu ana kadarki sonuçlar</h3>
+    <div class="table-wrap" style="border:0"><table>
+      <thead><tr><th>Deneme</th><th>Sonuç</th></tr></thead>
+      <tbody>
+        <tr><td>10 gerçek prospektüsün bölümlenmesi</td><td>10 / 10 doğru</td></tr>
+        <tr><td>Gerçek veride 11 soru (8 cevaplanabilir + 3 reddedilmesi gereken)</td><td>11 / 11 güvenli</td></tr>
+        <tr><td>Tam test seti (yaklaşık 60 soru, elle doğrulanmış)</td><td class="muted">Henüz yapılmadı</td></tr>
+        <tr><td>gemma3:4b ile qwen2.5:3b karşılaştırması</td><td class="muted">Henüz yapılmadı</td></tr>
+        <tr><td>Gerçek veride Ateşman önce → sonra</td><td class="muted">Henüz yapılmadı</td></tr>
+      </tbody>
+    </table></div>
+    <p class="muted">Ortalama cevap süresi soru başına yaklaşık 15-30 saniye (8 GB RAM'li M1 Mac).</p>
+  </div>
+</section>
+
+<!-- 11 -->
+<section id="durum">
+  <h2><span class="no">11.</span> Şu anki durum ve kalan işler</h2>
+  <div class="box">
+    <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap"><b>Genel ilerleme</b><span class="mono">~%60</span></div>
+    <div class="bar"><span style="width:60%"></span></div>
+  </div>
+  <div class="grid2">
+    <div class="box"><h3>Bitenler</h3>
+      <ul class="tight">
+        <li>Kurulum ve tüm kod</li>
+        <li>10 adımlık güvenlik geliştirme süreci</li>
+        <li>10 gerçek prospektüs, doğru bölümlenmiş</li>
+        <li>Otomatik testler</li>
+        <li>Çalışan web arayüzü</li>
+        <li>Rapor taslağı (iskelet ve yöntem bölümleri)</li>
+      </ul>
+    </div>
+    <div class="box"><h3>Kalanlar (16 Aralık'a kadar)</h3>
+      <ul class="tight">
+        <li>Veriyi 30-50 ilaca çıkarmak</li>
+        <li>Yaklaşık 60 soruluk test setini elle doğrulamak</li>
+        <li>Tam değerlendirme ve model karşılaştırması</li>
+        <li>Gerçek veride sadeleştirme ölçümü</li>
+        <li>5 kişiyle mini kullanıcı testi</li>
+        <li>Raporu tamamlamak, sunum ve demo videosu</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section id="sinir">
+  <h2><span class="no">12.</span> Sınırlılıklar</h2>
+  <ul class="tight">
+    <li><b>Kelime düzeyinde kontroller:</b> Olumsuzluk başka bir fiildeyse (kaynak "etkilemesi beklenmemektedir", cevap "etkiler") yakalanamaz. Bu yüzden resmi cümle her zaman gösteriliyor.</li>
+    <li><b>Tutucu tasarım:</b> Şüpheli cümleler silindiği için bazen cevap eksik kalıyor (Parol örneği). Bilinçli bir tercih: uydurmaktansa eksik söylemek.</li>
+    <li><b>Küçük model:</b> 4 milyar parametreli model kopyalamada iyi, soyut kararda zayıf; cevap başına 15-30 saniye sürüyor.</li>
+    <li><b>Taranmış PDF'ler:</b> Resim olarak kaydedilmiş PDF'ler OCR olmadan okunamıyor.</li>
+    <li><b>Ölçek:</b> Şu an 10 ilaç; kullanıcı testi küçük olacak.</li>
+    <li><b>Tıbbi tavsiye değildir:</b> Sistem doktor ya da eczacının yerini tutmaz.</li>
+  </ul>
+  <h3>Gelecek çalışmalar</h3>
+  <ul class="tight">
+    <li>İlaç kutusunun fotoğrafından ilacı tanıma (OCR veya barkod)</li>
+    <li>Sesli soru ve sesli cevap (yaşlılar ve görme engelliler için)</li>
+    <li>Arapça ve Farsça gibi dillerde çok dilli sürüm</li>
+    <li>İlaç-ilaç etkileşim veritabanı entegrasyonu</li>
+    <li>Gerçek bir Türkçe kök bulucu (Zemberek) ile daha doğru kontroller</li>
+  </ul>
+</section>
+
+<!-- 13 -->
+<section id="sorular">
+  <h2><span class="no">13.</span> Hocanın sorabileceği sorular</h2>
+  <details><summary>Neden ChatGPT'ye sormak yetmiyor?</summary><p>Genel botlar hafızasından cevap verir, kaynak göstermez ve kendinden emin bir şekilde uydurabilir. Ayrıca sorular dış sunuculara gider. Bizim sistem sadece o ilacın resmi metnine dayanır, kaynak cümleyi gösterir, bilmediğinde "bilmiyorum" der ve veri bilgisayardan çıkmaz.</p></details>
+  <details><summary>Neden büyük ve güçlü bir model kullanmadınız?</summary><p>Ücretsizlik ve gizlilik için. Ayrıca projenin araştırma sorusu tam olarak bu: küçük ve ücretsiz bir model sağlıkta güvenli kullanılabilir mi? Bulgumuz: tek başına hayır, ama her adımı kodla denetlenirse büyük ölçüde evet.</p></details>
+  <details><summary>Model yanlış bilgi verirse ne oluyor?</summary><p>Dört katman var: kanıtın kaynakta varlığı, kanıtın soruyla aynı konuda olması, cevaptaki kelime/sayı/olumsuzluk uyumu, son olarak da resmi cümlenin her zaman gösterilmesi. Geliştirmede yakalanan her hata bir test vakasına dönüştürüldü.</p></details>
+  <details><summary>Neden fine-tuning (ince ayar) yapmadınız?</summary><p>Türkçe sadeleştirilmiş prospektüs verisi yok; oluşturmak haftalar sürer. Ayrıca fine-tune edilmiş model de uydurabilir; asıl güvenliği kod sağlıyor. Fine-tuning gelecek çalışmalarda.</p></details>
+  <details><summary>Veriyi nereden aldınız, kullanmak yasal mı?</summary><p>TİTCK'in herkese açık sayfasından, resmi onaylı kullanma talimatları. Kamuya açık belgeler; sitenin kendi arama kutusuyla bulunup 10 dosya tek tek indirildi, toplu tarama yapılmadı. Sadece eğitim amaçlı kullanılıyor.</p></details>
+  <details><summary>Başarıyı nasıl ölçüyorsunuz?</summary><p>Elle doğrulanmış bir test setiyle dört ölçüt (bölüm isabeti, cevap verme, anahtar kelime kapsama, doğru reddetme), sadeleştirme için Ateşman puanı ve küçük bir kullanıcı testi. Ayrıca iki modeli aynı test setinde karşılaştıracağız.</p></details>
+  <details><summary>En zor kısım neydi?</summary><p>Türkçenin sondan eklemeli yapısı. "Kullanılabilir" ile "kullanmayınız" aynı kökten geliyor ama anlamları zıt. Olumsuzluğun kelimenin içindeki bir ekte saklı olması, anlamı tersine çeviren hataları yakalamayı zorlaştırdı.</p></details>
+  <details><summary>Kodu kim yazdı?</summary><p>Proje, kod yazımında bir yapay zekâ asistanından (Claude) yardım alınarak geliştirildi. Bunu hocanıza açıkça söylemenizi öneririz. Tasarım kararlarının nedenlerini, deney sürecini ve kodun ne yaptığını bu sayfadan ve koddaki açıklamalardan öğrenip kendi cümlelerinizle anlatabilmeniz önemli.</p></details>
+</section>
+
+<!-- 14 -->
+<section id="sozluk">
+  <h2><span class="no">14.</span> Terimler sözlüğü</h2>
+  <dl class="gloss">
+    <dt>NLP</dt><dd>Doğal Dil İşleme: bilgisayarın insan dilini anlaması ve üretmesi.</dd>
+    <dt>LLM / dil modeli</dt><dd>Metin üreten büyük yapay zekâ modeli. Bizde gemma3:4b.</dd>
+    <dt>Parametre</dt><dd>Modelin öğrendiği sayılar. 4b = 4 milyar parametre; büyük modellerde yüz milyarlarca.</dd>
+    <dt>Halüsinasyon</dt><dd>Modelin kaynakta olmayan bilgiyi kendinden emin bir şekilde üretmesi.</dd>
+    <dt>RAG</dt><dd>Önce ilgili metni bulup modele gösterme, sonra ondan cevap üretme yöntemi.</dd>
+    <dt>Embedding</dt><dd>Metni anlamını temsil eden bir sayı dizisine (vektöre) çevirme. Bizde her parça 1024 sayı.</dd>
+    <dt>Kosinüs benzerliği</dt><dd>İki vektörün ne kadar aynı yöne baktığı; 1'e yakınsa anlamca yakın.</dd>
+    <dt>Parçalama (chunking)</dt><dd>Uzun metni küçük parçalara bölme. Bizde yaklaşık 700 karakter, cümle sınırında.</dd>
+    <dt>Few-shot</dt><dd>Modele talimatla birlikte bir-iki örnek göstermek. Fine-tuning gerektirmeden kaliteyi artırır.</dd>
+    <dt>Fine-tuning</dt><dd>Modeli yeni verilerle yeniden eğitmek. Bu projede yapılmadı.</dd>
+    <dt>Ollama</dt><dd>Açık modelleri kendi bilgisayarında çalıştırmayı sağlayan ücretsiz program.</dd>
+    <dt>KT / KÜB</dt><dd>Kullanma Talimatı (hasta için) / Kısa Ürün Bilgisi (doktor için).</dd>
+    <dt>Ateşman puanı</dt><dd>Türkçe metnin okunabilirliği; yüksek puan daha kolay demek.</dd>
+  </dl>
+</section>
+
+<footer>Konuşan Prospektüs · Ara durum notu, Kasım 2026. Bu sistem eğitim amaçlı bir prototiptir; tıbbi tavsiye yerine geçmez.</footer>
+</div>

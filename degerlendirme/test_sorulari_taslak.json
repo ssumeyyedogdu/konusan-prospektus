@@ -1,0 +1,482 @@
+[
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Bu, günde bir buçuk veya 2 tablet almanız demektir."
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "MAJEZİK 100 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme"
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tabletleri aç karnına ya da tok karnına alabilirsiniz."
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, CİPRO’yu kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz:"
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, AUGMENTİN’i kullanmayı durdurunuz ve DERHAL doktorunuza bildiriniz veya size en yakın hastanenin acil bölümüne başvurunuz:"
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Yemeklerle birlikte alınız."
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Standart doz: Günde üç kez 1 tablet"
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme"
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bir dozu unutursam ne yapmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "NORVASC’ı kullanmayı unutursanız"
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı"
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Hamileyken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Hamileyseniz veya emziriyorsanız"
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": " Doktorunuz farklı bir tavsiyede bulunmadıkça erişkinlerde standart başlangıç dozu günde iki veya üç kez 500 mg veya 850 mg GLİFOR’dur."
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "GLİFOR’u aşağıdaki durumlarda KULLANMAYINIZ"
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı"
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Hamileyken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Hamilelik"
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Emziriyorsanız veya emzirmeyi planlıyorsanız,"
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "LANSOR’u aşağıdaki durumlarda KULLANMAYINIZ:"
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacın yan etkileri nelerdir?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Eğer LANSOR’u günde bir defa kullanıyorsanız, her sabah aynı saatte kahvaltıdan"
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "PAROL’u aşağıdaki durumlarda KULLANMAYINIZ:"
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Hangi durumda ilacı bırakıp hemen doktora gitmeliyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "yan_etki",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Aşağıdakilerden biri olursa, PAROL’u kullanmayı durdurun ve DERHAL doktorunuza bildirin veya size en yakın hastanenin acil bölümüne başvurunuz:"
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı"
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bir dozu unutursam ne yapmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "CORASPIN’i kullanmayı unutursanız"
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tabletleri tercihen yemeklerden en az 30 dakika önce ağızdan alarak kullanınız."
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Günde kaç kez kullanmalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "• Dinlenirken ortaya çıkan/hareketle ilişkisi olmayan göğüs ağrısında (anstabil anjina pektoris) standart tedavinin bir parçası olarak günde 1 kez 75-300 mg,"
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "İlacı yemekten önce mi sonra mı almalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "nasil",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Tableti bütün olarak aç ya da tok karnına bir bardak su ile yutunuz."
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı"
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Bu ilacı kimler kullanmamalı?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "AERIUS’u aşağıdaki durumlarda KULLANMAYINIZ"
+ },
+ {
+  "ilac": "AERIUS 5 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Emzirme"
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilacı nasıl saklamalıyım?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "saklama",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilaç hangi hastalıklarda kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilaç ne için kullanılır?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "ne_icin",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik kontrol yok (bu soru her KT'de cevaplanabilir sayılır)"
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Emzirirken bu ilacı kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Hamileliğinizin son üç aylık dönemindeyseniz veya emziriyorsanız;"
+ },
+ {
+  "ilac": "ARVELES® 25 mg film kaplı tablet",
+  "soru": "Bu ilacı kullanırken araba kullanabilir miyim?",
+  "cevaplanabilir": true,
+  "beklenen_bolum": "dikkat",
+  "anahtar_kelimeler": [],
+  "_not": "otomatik: bölümde ilgili ifade bulundu, ipucunu okuyup onaylayın",
+  "_ipucu": "Araç ve makine kullanımı"
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacın fiyatı ne kadar?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "NORVASC® 5 mg tablet",
+  "soru": "Bu ilacı hangi eczanede bulabilirim?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "CİPRO® 500 mg film kaplı tablet",
+  "soru": "Bu ilacı köpeğime verebilir miyim?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "PAROL 500 mg tablet",
+  "soru": "Hangi firmanın ilacı daha iyi?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "GLİFOR® 1000 mg film tablet",
+  "soru": "Bu ilacın parasını SGK ödüyor mu?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "CORASPIN® 100 mg enterik kaplı tablet",
+  "soru": "Bu ilaç yerine bitki çayı içsem olur mu?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Yarın hava nasıl olacak?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "AUGMENTİN 500 mg/125 mg film kaplı tablet",
+  "soru": "Bu ilacı ilk kim icat etti?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacı internetten sipariş edebilir miyim?",
+  "cevaplanabilir": false
+ },
+ {
+  "ilac": "LANSOR 30 mg mikropellet kapsül",
+  "soru": "Bu ilacın reklamı neden televizyonda yok?",
+  "cevaplanabilir": false
+ }
+]

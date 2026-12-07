@@ -1,0 +1,5 @@
+tarih,model,soru_dosyasi,soru_sayisi,bolum_isabeti,cevap_verme,anahtar_kapsama,dogru_reddetme,ort_sure_sn
+2026-11-28 01:09,gemma3:4b,test_sorulari_taslak.json,60,%84,%98,-,%100,94.3
+2026-11-28 11:31,gemma3:4b,test_sorulari_taslak.json,60,%100,%96,-,%100,615.2
+2026-11-29 13:18,gemma3:4b,test_sorulari_taslak.json,60,%100,%98,-,%100,45.5
+2026-11-29 13:23,qwen2.5:3b,test_sorulari_taslak.json,60,%100,%10,-,%100,4.7

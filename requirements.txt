@@ -1,0 +1,4 @@
+pymupdf>=1.24      # PDF'ten metin çıkarma (hızlı, kurulumu kolay)
+numpy>=1.26        # Vektör hesapları (kosinüs benzerliği)
+requests>=2.31     # Ollama'nın yerel API'sine istek atmak için
+streamlit>=1.35    # Web arayüzü
